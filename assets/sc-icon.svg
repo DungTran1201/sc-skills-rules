@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="sc-skills-rules exclusive icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C38"/>
+      <stop offset="100%" stop-color="#090D1A"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="armLeftGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <linearGradient id="armRightGrad" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="60%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer rounded badge -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="3.5"/>
+
+  <!-- Subtle blueprint grid inside badge -->
+  <g stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1">
+    <line x1="64" y1="24" x2="64" y2="232"/>
+    <line x1="128" y1="24" x2="128" y2="232"/>
+    <line x1="192" y1="24" x2="192" y2="232"/>
+    <line x1="24" y1="64" x2="232" y2="64"/>
+    <line x1="24" y1="128" x2="232" y2="128"/>
+    <line x1="24" y1="192" x2="232" y2="192"/>
+  </g>
+
+  <!-- Ambient core aura -->
+  <circle cx="128" cy="126" r="78" fill="url(#coreGlow)"/>
+
+  <!-- Rule & Scenario orbital rings -->
+  <circle cx="128" cy="126" r="68" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="128" cy="126" r="50" fill="none" stroke="#818CF8" stroke-opacity="0.3" stroke-width="1.5"/>
+
+  <!-- Left Teleop Arm (Reference / OpenArm motif) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 38 192 L 62 152 L 54 106 L 86 94" stroke="url(#armLeftGrad)" stroke-width="9"/>
+    <!-- Left gripper -->
+    <path d="M 86 94 L 100 84 M 86 94 L 98 106" stroke="#BAE6FD" stroke-width="4.5"/>
+  </g>
+  <!-- Left arm joints -->
+  <circle cx="38" cy="192" r="7" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="62" cy="152" r="6.5" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="54" cy="106" r="6" fill="#0F172A" stroke="#7DD3FC" stroke-width="3"/>
+  <circle cx="86" cy="94" r="5" fill="#BAE6FD"/>
+
+  <!-- Right Teleop Arm (Follower / Paired-data motif) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 218 192 L 194 152 L 202 106 L 170 94" stroke="url(#armRightGrad)" stroke-width="9"/>
+    <!-- Right gripper -->
+    <path d="M 170 94 L 156 84 M 170 94 L 158 106" stroke="#E0E7FF" stroke-width="4.5"/>
+  </g>
+  <!-- Right arm joints -->
+  <circle cx="218" cy="192" r="7" fill="#0F172A" stroke="#818CF8" stroke-width="3"/>
+  <circle cx="194" cy="152" r="6.5" fill="#0F172A" stroke="#818CF8" stroke-width="3"/>
+  <circle cx="202" cy="106" r="6" fill="#0F172A" stroke="#A5B4FC" stroke-width="3"/>
+  <circle cx="170" cy="94" r="5" fill="#E0E7FF"/>
+
+  <!-- Central Scenario Core (Paired-Data 3.0 Bundle Diamond) -->
+  <polygon points="128,84 162,126 128,168 94,126" fill="url(#coreGrad)" stroke="#FEF3C7" stroke-width="2.5"/>
+  <polygon points="128,98 148,126 128,154 108,126" fill="#0B1120" fill-opacity="0.35"/>
+
+  <!-- Paired-data link nodes (Ref -> Follower) -->
+  <circle cx="128" cy="126" r="7" fill="#FEF3C7"/>
+  <circle cx="128" cy="58" r="4" fill="#38BDF8"/>
+  <path d="M 128 42 L 131 50 L 139 53 L 131 56 L 128 64 L 125 56 L 117 53 L 125 50 Z" fill="#FDE68A"/>
+
+  <!-- Bottom base bar representing AGENTS.md foundation -->
+  <rect x="74" y="198" width="108" height="10" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="86" y="201" width="36" height="4" rx="2" fill="#38BDF8"/>
+  <rect x="128" y="201" width="22" height="4" rx="2" fill="#818CF8"/>
+  <rect x="155" y="201" width="15" height="4" rx="2" fill="#F59E0B"/>
+</svg>
